@@ -1,0 +1,16 @@
+{
+  "name": "БортЖурнал",
+  "short_name": "БортЖурнал",
+  "start_url": "/Calc/",
+  "scope": "/Calc/",
+  "display": "standalone",
+  "background_color": "#0f0f13",
+  "theme_color": "#0f0f13",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3774/3774278.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
